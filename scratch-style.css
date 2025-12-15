@@ -1,0 +1,68 @@
+/* Custom Background Color & Fonts (Rubric Requirement) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #555555;
+    background-color: #aadff0; /* Matches your styles.css */
+    margin: 20px;
+}
+
+/* Font Colors (Rubric Requirement) */
+h1, h3, h4 {
+    color: maroon; /* Matches your link style */
+}
+
+a {
+    color: maroon;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* Div 1: Navigation Menu */
+.nav-menu {
+    font-size: 18px;
+    padding: 10px;
+    border-bottom: 2px solid gray;
+    background-color: #ffffff;
+}
+
+/* Div 2: Content Area (Using your 'box1' style idea) */
+.box1 {
+    border: 1px solid gray;
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* Div 3: Specific styling for the content area */
+.content-area {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Div 4: Specific styling for the video area */
+.video-area {
+    text-align: center;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f0f0f0;
+}
+
+/* Div 5: Stats area */
+.stats-area {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
